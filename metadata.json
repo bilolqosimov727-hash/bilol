@@ -1,0 +1,6 @@
+{
+  "name": "Neon Shashka 3D — Chevrolet Malibu",
+  "description": "3D tungi neon magistrallarda Chevrolet Malibu salon va tashqi ko'rinishi bilan shashka o'yini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
